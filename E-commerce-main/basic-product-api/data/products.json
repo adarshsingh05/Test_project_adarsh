@@ -1,0 +1,132 @@
+[
+  {
+    "id": "1",
+    "title": "Wireless Bluetooth Headphones",
+    "description": "High-quality wireless headphones with noise cancellation",
+    "price": 99.99,
+    "category": "Electronics",
+    "imageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",
+    "stock": 50,
+    "rating": 4.5
+  },
+  {
+    "id": "2",
+    "title": "Cotton T-Shirt",
+    "description": "Comfortable cotton t-shirt in various colors",
+    "price": 24.99,
+    "category": "Apparel",
+    "imageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500",
+    "stock": 100,
+    "rating": 4.2
+  },
+  {
+    "id": "3",
+    "title": "Running Shoes",
+    "description": "Professional running shoes with excellent cushioning",
+    "price": 129.99,
+    "category": "Apparel",
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500",
+    "stock": 30,
+    "rating": 4.7
+  },
+  {
+    "id": "4",
+    "title": "Smartphone",
+    "description": "Latest smartphone with advanced features",
+    "price": 699.99,
+    "category": "Electronics",
+    "imageUrl": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500",
+    "stock": 25,
+    "rating": 4.8
+  },
+  {
+    "id": "5",
+    "title": "Coffee Maker",
+    "description": "Automatic coffee maker for home use",
+    "price": 89.99,
+    "category": "Home & Kitchen",
+    "imageUrl": "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=500",
+    "stock": 15,
+    "rating": 4.3
+  },
+  {
+    "id": "6",
+    "title": "Denim Jeans",
+    "description": "Classic denim jeans with perfect fit",
+    "price": 59.99,
+    "category": "Apparel",
+    "imageUrl": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=500",
+    "stock": 75,
+    "rating": 4.4
+  },
+  {
+    "id": "7",
+    "title": "Laptop",
+    "description": "High-performance laptop for work and gaming",
+    "price": 1299.99,
+    "category": "Electronics",
+    "imageUrl": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500",
+    "stock": 10,
+    "rating": 4.9
+  },
+  {
+    "id": "8",
+    "title": "Kitchen Blender",
+    "description": "Professional kitchen blender for smoothies and cooking",
+    "price": 149.99,
+    "category": "Home & Kitchen",
+    "imageUrl": "https://images.unsplash.com/photo-1570222094114-d054a817e56b?w=500",
+    "stock": 20,
+    "rating": 4.6
+  },
+  {
+    "id": "9",
+    "title": "Winter Jacket",
+    "description": "Warm winter jacket for cold weather",
+    "price": 199.99,
+    "category": "Apparel",
+    "imageUrl": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500",
+    "stock": 40,
+    "rating": 4.1
+  },
+  {
+    "id": "10",
+    "title": "Gaming Console",
+    "description": "Next-generation gaming console",
+    "price": 499.99,
+    "category": "Electronics",
+    "imageUrl": "https://images.unsplash.com/photo-1486401899868-0e435ed85128?w=500",
+    "stock": 8,
+    "rating": 4.8
+  },
+  {
+    "title": "New Product",
+    "description": "This is a detailed description of the new product",
+    "price": 49.99,
+    "category": "Electronics",
+    "imageUrl": "https://example.com/image.jpg",
+    "stock": 25,
+    "rating": 4,
+    "id": "mdtfriw08j4f63z8qrf"
+  },
+  {
+    "title": "New Product",
+    "description": "This is a detailed description of the new product",
+    "price": 49.99,
+    "category": "Electronics",
+    "imageUrl": "https://example.com/image.jpg",
+    "stock": 25,
+    "rating": 4,
+    "id": "mdtfvuy2g6vvezq0o6k"
+  },
+  {
+    "title": "testing 04",
+    "description": "This is a detailed description of the new product",
+    "price": 49.99,
+    "category": "Electronics",
+    "imageUrl": "https://example.com/image.jpg",
+    "stock": 25,
+    "rating": 4,
+    "id": "mdtfzylq6tv65b5g15k"
+  }
+]
